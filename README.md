@@ -1,4 +1,5 @@
 # 💫 About Me:
+
 Hi there! I'm a passionate Computer Science student focused on building full-stack web applications, exploring mobile development, and diving into data-driven projects. I love turning ideas into clean, functional code and continuously expanding my technical toolkit.<br><br>🎓 Education: Pursuing a Bachelor's degree in Computer Science (currently in my 4th semester).<br><br>💻 Core Tech Stack: JavaScript, Python, Node.js, Express, MongoDB, and Firebase.<br><br>🌐 Web Deployment & Tools: Experienced with hosting and backend services like Netlify, Supabase, and Git/GitHub.<br><br>📱 Mobile Development: Completed a 10-week Android Developer Virtual Internship, building a solid foundation in mobile app architecture.<br><br>📊 Other Interests: Data Communication & Networking, Operating Systems, FinTech applications, and automating content curation workflows.
 
 
